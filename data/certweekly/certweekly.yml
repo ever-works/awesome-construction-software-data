@@ -1,0 +1,11 @@
+name: "CertWeekly"
+description: "CertWeekly makes the weekly certified payroll report for subcontractors on US prevailing-wage public works jobs. Upload a timesheet CSV and it checks pay against the wage rates you enter, flags underpaid workers, and builds the federal WH-347 PDF and the California eCPR file. From $39 a month; the first report is free."
+source_url: "https://certweekly.com/"
+category: "Construction Accounting"
+tags:
+  - "paid"
+  - "accounting"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/certweekly.com.ico"
+markdown: "## Pricing\n\nPaid, from $39 a month. First report free.\n\n## Links\n\n- Website: <https://certweekly.com/>\n- Free WH-347 form filler: <https://certweekly.com/free-wh-347-form>\n"
+updated_at: "2026-12-16 10:00"

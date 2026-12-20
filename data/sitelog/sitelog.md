@@ -1,6 +1,6 @@
 ## Overview
 
-SiteLog is a phone app for construction daily logs and punch lists. A foreman or site supervisor fills in the day's report on site and emails it to the GC as a clean PDF. No account, no ads, and it works with no signal.
+SiteLog is a phone app for construction daily logs and punch lists. A foreman or site supervisor fills in the day's report on site and emails it to the GC as a PDF. No account, no ads, and it works with no signal.
 
 ## Features
 

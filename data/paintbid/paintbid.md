@@ -1,6 +1,6 @@
 ## Overview
 
-PaintBid is a phone app for painting contractors that turns rooms into exact gallons, labor hours and a price, then sends a PDF quote the client can sign. Offline, no login, no ads.
+PaintBid is a phone app for painting contractors that turns rooms into gallons, labor hours and a price, then sends a PDF quote the client can sign. Offline, no login, no ads.
 
 ## Features
 

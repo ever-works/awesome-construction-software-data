@@ -1,0 +1,11 @@
+name: "DIY Calculator"
+description: "Browser-based calculators for estimating construction and landscaping materials and costs from project dimensions."
+source_url: "https://diycalculator.org/"
+category: "Estimating & Takeoff"
+tags:
+  - "estimating"
+  - "web-based"
+  - "construction-estimating"
+featured: false
+markdown: "## Overview\n\nDIY Calculator estimates material quantities for construction and landscaping projects from site measurements.\n\n## Features\n\n- Estimate concrete, gravel, mulch, topsoil, tile and pavers\n- Enter dimensions in feet, inches, yards or meters\n- Review a measurement diagram and the formula behind the result\n- Calculate an estimated cost using a unit price\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://diycalculator.org/>\n"
+updated_at: "2026-12-21 19:07"

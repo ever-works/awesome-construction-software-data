@@ -1,0 +1,13 @@
+name: "BidTrellis"
+description: "Bid leveling tools for general contractors: an Excel workbook, a PDF checklist and a browser calculator to compare revised subcontractor quotes, flag missing scope and see how allowances change the total."
+source_url: "https://bidtrellis.skippingpenny32.chatgpt.site/"
+category: "Estimating & Takeoff"
+tags:
+  - "estimating"
+  - "construction-estimating"
+  - "browser-based"
+  - "desktop"
+  - "freemium"
+featured: false
+markdown: "## Overview\n\nBidTrellis helps general contractors and estimators compare a revised subcontractor quote with the previous version and price what was left out.\n\n## Features\n\n- Excel workbook for comparing bids, with editable allowances\n- Fillable PDF checklist for reviewing a revision\n- Browser calculator that weighs a price change against the cost of excluded work\n- Offline desktop demo with a fictional project: scope matrix, revision log, printed report and CSV export\n\n## Limits\n\n- Does not read proposal PDFs; the user enters coverage and allowances\n- The demo cannot create or save your own projects\n- The Windows build is unsigned\n\n## Pricing\n\nThe workbook, checklist, calculator and demo are free, without an account. A desktop license is planned at US$99 once per estimator and was not on sale in January 2027.\n\n## Links\n\n- Website: <https://bidtrellis.skippingpenny32.chatgpt.site/>\n- Field kit: <https://github.com/Amazon-Dev12345/bidtrellis-field-kit>\n"
+updated_at: "2027-01-02 08:30"
